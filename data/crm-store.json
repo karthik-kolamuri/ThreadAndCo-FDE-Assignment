@@ -1,0 +1,290 @@
+{
+  "simulatedIstHour": null,
+  "contacts": [
+    {
+      "id": "c_arjun_indiranagar",
+      "firstName": "Arjun",
+      "phone": "+91 98450 11223",
+      "email": "arjun@kaverilabs.in",
+      "customFields": {
+        "enquiryType": "Bulk / Corporate Order",
+        "garmentType": "Polo T-shirt",
+        "estimatedQuantity": 85,
+        "brandingNeeded": "Embroidery",
+        "timelineUrgency": "Rush (7–10 days)",
+        "deliveryLocation": "Bengaluru",
+        "homeVisitRequested": false,
+        "companyOrEventName": "Kaveri Labs Offsite"
+      },
+      "createdAt": "2026-12-16T12:26:36.055Z",
+      "updatedAt": "2026-12-16T13:16:57.724Z",
+      "indicativeEstimate": {
+        "supported": true,
+        "perPieceRangeLabel": "~Rs 600 / pc",
+        "indicativeTotalRangeLabel": "~Rs 66,300 (indicative)",
+        "turnaroundLabel": "12–15 working days after design approval & 50% advance (1 free mock-up; Rs 500/extra revision)",
+        "deliveryLabel": "Free delivery across Bengaluru",
+        "rushNote": "Rush requested (+30% extra, min 7 days) — subject to Meera's workshop capacity check.",
+        "disclaimer": "Indicative estimate only. Firm quote comes from Meera or Rohit."
+      },
+      "tags": [
+        "source:funnel-form",
+        "delivery:bengaluru-free",
+        "type:bulk-corporate",
+        "priority:rush",
+        "human:active"
+      ],
+      "stage": "Human Review / Quoting",
+      "botActive": false,
+      "messages": [
+        {
+          "id": "chat_1797426516055_wa",
+          "sender": "bot",
+          "senderName": "Thread & Co. Workflow",
+          "text": "Hi Arjun, thanks for reaching out to Thread & Co. in Bengaluru!\n\nWe received your enquiry for 85 Polo T-shirts (Embroidery). As an indicative guide only, that tier is ~Rs 600 / pc (~Rs 66,300 (indicative)), including 1 free design mock-up.\n\nMeera or Rohit will review your details and share a firm quote shortly (workshop hours: Mon–Sat, 10am–7pm). Reply here with your logo or fabric preference!",
+          "timestamp": "2026-12-16T12:26:36.055Z"
+        },
+        {
+          "id": "chat_1797427017724_quote",
+          "sender": "human",
+          "senderName": "Meera (Firm Quote)",
+          "text": "Hi Arjun, Meera here from Thread & Co. Your firm quote is 502. Once you confirm & share 50% advance (for bulk) or pick your fitting slot (for made-to-measure), we'll schedule it on our 9-tailor floor!",
+          "timestamp": "2026-12-16T13:16:57.724Z"
+        }
+      ],
+      "firmQuoteSent": "502"
+    },
+    {
+      "id": "c_priya_sherwani",
+      "firstName": "Priya",
+      "phone": "+91 99001 44556",
+      "email": "priya.nair@gmail.com",
+      "customFields": {
+        "enquiryType": "Individual Made-to-Measure",
+        "garmentType": "Sherwani / Occasion Wear",
+        "estimatedQuantity": 1,
+        "brandingNeeded": "None (Plain / Tailored)",
+        "timelineUrgency": "Standard (2+ weeks)",
+        "deliveryLocation": "Bengaluru",
+        "homeVisitRequested": true,
+        "companyOrEventName": ""
+      },
+      "createdAt": "2026-12-16T12:43:36.055Z",
+      "updatedAt": "2026-12-16T12:43:36.055Z",
+      "indicativeEstimate": {
+        "supported": true,
+        "perPieceRangeLabel": "From Rs 12,000 / pc",
+        "indicativeTotalRangeLabel": "From Rs 12,000 (indicative)",
+        "turnaroundLabel": "10 days + 1 fitting session before delivery",
+        "deliveryLabel": "Free delivery across Bengaluru",
+        "homeVisitLabel": "Home measurement visit: Rs 300 WAIVED (order above Rs 10,000)",
+        "homeVisitWaived": true,
+        "disclaimer": "Indicative starting price only. Firm quote confirmed by Meera or Rohit after fabric selection."
+      },
+      "tags": [
+        "source:funnel-form",
+        "delivery:bengaluru-free",
+        "type:individual-mtm"
+      ],
+      "stage": "Qualifying (Bot / WhatsApp)",
+      "botActive": true,
+      "messages": [
+        {
+          "id": "chat_1797426516056_wa",
+          "sender": "bot",
+          "senderName": "Thread & Co. Workflow",
+          "text": "Hi Priya, lovely to hear from you! Welcome to Thread & Co. in Bengaluru.\n\nFor made-to-measure Sherwani / Occasion Wear, pricing starts From Rs 12,000 / pc (firm quote confirmed by Meera or Rohit once you select your fabric). Standard stitching is 10 days + 1 fitting session before delivery.\n\nHome measurement visit: Rs 300 WAIVED (order above Rs 10,000). Would you like to visit our Bengaluru workshop (Mon–Sat, 10am–7pm) or schedule a home visit?",
+          "timestamp": "2026-12-16T12:43:36.055Z"
+        }
+      ]
+    },
+    {
+      "id": "c_rohan_small",
+      "firstName": "Rohan",
+      "phone": "+91 97312 88990",
+      "email": "rohan.k@yahoo.com",
+      "customFields": {
+        "enquiryType": "Bulk / Corporate Order",
+        "garmentType": "Round-neck T-shirt",
+        "estimatedQuantity": 8,
+        "brandingNeeded": "Screen Print",
+        "timelineUrgency": "Standard (2+ weeks)",
+        "deliveryLocation": "Bengaluru",
+        "homeVisitRequested": false,
+        "companyOrEventName": "College Club"
+      },
+      "createdAt": "2026-12-16T12:58:36.055Z",
+      "updatedAt": "2026-12-16T12:58:36.055Z",
+      "indicativeEstimate": {
+        "supported": false,
+        "reasonIfUnsupported": "Minimum order for bulk or printed/embroidered apparel is 25 pieces (no single-piece printed t-shirts).",
+        "perPieceRangeLabel": "Min. 25 pcs required",
+        "indicativeTotalRangeLabel": "Below 25-piece minimum",
+        "turnaroundLabel": "N/A",
+        "deliveryLabel": "Free delivery across Bengaluru",
+        "disclaimer": "Polite decline triggered automatically per Rule #2."
+      },
+      "tags": [
+        "source:funnel-form",
+        "delivery:bengaluru-free",
+        "status:disqualified-under-25"
+      ],
+      "stage": "Not a Fit / Closed",
+      "botActive": true,
+      "messages": [
+        {
+          "id": "chat_1797426516056_wa",
+          "sender": "bot",
+          "senderName": "Thread & Co. Workflow",
+          "text": "Hi Rohan, thank you for writing to Thread & Co. in Bengaluru!\n\nBecause everything we stitch is made to order in our 9-tailor workshop, our minimum for bulk or printed orders is 25 pieces, and we don't offer single-piece printed t-shirts, fabric-only sales, or alterations on outside garments.\n\nWe wanted to let you know right away so you aren't kept waiting. If your count reaches 25+ or you'd like custom-tailored shirts, trousers, blazers, or occasion wear, just reply here!",
+          "timestamp": "2026-12-16T12:58:36.055Z"
+        }
+      ]
+    }
+  ],
+  "outbox": [
+    {
+      "id": "msg_1797427017724_quote",
+      "contactId": "c_arjun_indiranagar",
+      "contactName": "Arjun",
+      "channel": "whatsapp",
+      "recipient": "+91 98450 11223",
+      "body": "Hi Arjun, Meera here from Thread & Co. Your firm quote is 502. Once you confirm & share 50% advance (for bulk) or pick your fitting slot (for made-to-measure), we'll schedule it on our 9-tailor floor!",
+      "status": "sent",
+      "createdAt": "2026-12-16T13:16:57.724Z",
+      "workflowStep": "Meera Firm Quote Dispatched (Bot Stopped)"
+    },
+    {
+      "id": "msg_1797426516056_wa",
+      "contactId": "c_rohan_small",
+      "contactName": "Rohan",
+      "channel": "whatsapp",
+      "recipient": "+91 97312 88990",
+      "body": "Hi Rohan, thank you for writing to Thread & Co. in Bengaluru!\n\nBecause everything we stitch is made to order in our 9-tailor workshop, our minimum for bulk or printed orders is 25 pieces, and we don't offer single-piece printed t-shirts, fabric-only sales, or alterations on outside garments.\n\nWe wanted to let you know right away so you aren't kept waiting. If your count reaches 25+ or you'd like custom-tailored shirts, trousers, blazers, or occasion wear, just reply here!",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:58:36.055Z",
+      "workflowStep": "Branch A: Polite Decline WhatsApp"
+    },
+    {
+      "id": "msg_1797426516056_wa",
+      "contactId": "c_priya_sherwani",
+      "contactName": "Priya",
+      "channel": "whatsapp",
+      "recipient": "+91 99001 44556",
+      "body": "Hi Priya, lovely to hear from you! Welcome to Thread & Co. in Bengaluru.\n\nFor made-to-measure Sherwani / Occasion Wear, pricing starts From Rs 12,000 / pc (firm quote confirmed by Meera or Rohit once you select your fabric). Standard stitching is 10 days + 1 fitting session before delivery.\n\nHome measurement visit: Rs 300 WAIVED (order above Rs 10,000). Would you like to visit our Bengaluru workshop (Mon–Sat, 10am–7pm) or schedule a home visit?",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:43:36.055Z",
+      "workflowStep": "Branch C: Individual MTM WhatsApp"
+    },
+    {
+      "id": "msg_1797426516056_email",
+      "contactId": "c_priya_sherwani",
+      "contactName": "Priya",
+      "channel": "email",
+      "recipient": "priya.nair@gmail.com",
+      "subject": "Your made-to-measure enquiry — Thread & Co.",
+      "body": "Hi Priya,\n\nThanks for enquiring about a custom Sherwani / Occasion Wear with Thread & Co.\n\n• Indicative Starting Price: From Rs 12,000 / pc\n• Turnaround: 10 days + 1 fitting session before delivery\n• Measurement: Home measurement visit: Rs 300 WAIVED (order above Rs 10,000)\n• Delivery: Free delivery across Bengaluru\n\nReply on WhatsApp or visit us Mon–Sat, 10am–7pm.\n\nMeera & Rohit · Thread & Co.",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:43:36.055Z",
+      "workflowStep": "Branch C: Individual MTM Email"
+    },
+    {
+      "id": "msg_1797426516055_alert",
+      "contactId": "c_arjun_indiranagar",
+      "contactName": "Arjun",
+      "channel": "internal_alert",
+      "recipient": "Meera & Rohit (Urgent Corporate Queue)",
+      "subject": "PRIORITY BULK: Arjun — 85 pcs",
+      "body": "PRIORITY CORPORATE LEAD (Kaveri Labs Offsite):\n• Contact: Arjun (+91 98450 11223)\n• Order: 85 × Polo T-shirt (Embroidery)\n• Indicative Range: ~Rs 600 / pc (~Rs 66,300 (indicative))\n• Delivery: Free delivery across Bengaluru\n• Timeline: Rush (7–10 days)\n\nSLA: Reply within 1 hour during workshop hours (Mon–Sat, 10am–7pm).",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:26:36.055Z",
+      "workflowStep": "Branch B: Immediate Internal Alert to Meera"
+    },
+    {
+      "id": "msg_1797426516055_wa",
+      "contactId": "c_arjun_indiranagar",
+      "contactName": "Arjun",
+      "channel": "whatsapp",
+      "recipient": "+91 98450 11223",
+      "body": "Hi Arjun, thanks for reaching out to Thread & Co. in Bengaluru!\n\nWe received your enquiry for 85 Polo T-shirts (Embroidery). As an indicative guide only, that tier is ~Rs 600 / pc (~Rs 66,300 (indicative)), including 1 free design mock-up.\n\nMeera or Rohit will review your details and share a firm quote shortly (workshop hours: Mon–Sat, 10am–7pm). Reply here with your logo or fabric preference!",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:26:36.055Z",
+      "workflowStep": "Branch B: Corporate Bulk WhatsApp"
+    },
+    {
+      "id": "msg_1797426516055_email",
+      "contactId": "c_arjun_indiranagar",
+      "contactName": "Arjun",
+      "channel": "email",
+      "recipient": "arjun@kaverilabs.in",
+      "subject": "Your bulk apparel enquiry — Thread & Co., Bengaluru",
+      "body": "Hi Arjun,\n\nThank you for contacting Thread & Co. for 85 Polo T-shirts.\n\nSummary & Indicative Guide:\n• Indicative Range: ~Rs 600 / pc (~Rs 66,300 (indicative)) — firm quote confirmed by Meera or Rohit\n• Mock-up: 1 free design mock-up included (Rs 500 per extra revision round)\n• Turnaround: 12–15 working days after design approval & 50% advance (1 free mock-up; Rs 500/extra revision)\n• Delivery: Free delivery across Bengaluru\n• Timeline noted: Rush (7–10 days)\n\nWarm regards,\nMeera & Rohit · Thread & Co. (Mon–Sat, 10am–7pm)",
+      "status": "sent",
+      "createdAt": "2026-12-16T12:26:36.055Z",
+      "workflowStep": "Branch B: Corporate Bulk Email"
+    }
+  ],
+  "workflowLogs": [
+    {
+      "id": "wf_1797426516056",
+      "contactId": "c_rohan_small",
+      "workflowName": "WF-01: Thread & Co. — New Enquiry Router",
+      "branch": "Disqualified (Cannot Serve)",
+      "stepsExecuted": [
+        "Trigger: Form Submitted (Thread & Co. Smart Funnel)",
+        "Action: Add Tag [source:funnel-form]",
+        "Action: Create/Update Opportunity in [Thread & Co. — Enquiries]",
+        "Condition: 3-Way Split -> [Branch A: Disqualified (<25 pcs)]",
+        "Action: Add Tag [status:disqualified-under-25]",
+        "Action: Move Pipeline -> [Not a Fit / Closed]",
+        "Wait: Quiet Hours Guard (11:00 IST (Simulated)) -> Window Open (8 AM–9 PM IST)",
+        "Action: WhatsApp (SMS) -> Polite Decline (sent)"
+      ],
+      "quietHoursApplied": false,
+      "clockUsedLabel": "11:00 IST (Simulated)",
+      "executedAt": "2026-12-16T12:58:36.055Z"
+    },
+    {
+      "id": "wf_1797426516056",
+      "contactId": "c_priya_sherwani",
+      "workflowName": "WF-01: Thread & Co. — New Enquiry Router",
+      "branch": "Individual Made-to-Measure",
+      "stepsExecuted": [
+        "Trigger: Form Submitted (Thread & Co. Smart Funnel)",
+        "Action: Add Tag [source:funnel-form]",
+        "Action: Create/Update Opportunity in [Thread & Co. — Enquiries]",
+        "Condition: 3-Way Split -> [Branch C: Individual Made-to-Measure]",
+        "Action: Add Tag [type:individual-mtm]",
+        "Action: Move Pipeline -> [Qualifying (Bot / WhatsApp)]",
+        "Action: Standard Pacing (Corporate leads remain prioritized above individual)",
+        "Wait: Quiet Hours Guard (11:00 IST (Simulated)) -> Window Open (8 AM–9 PM IST)",
+        "Action: WhatsApp (SMS) -> Made-to-Measure Follow-up (sent)",
+        "Action: Email -> Made-to-Measure Guide (sent)"
+      ],
+      "quietHoursApplied": false,
+      "clockUsedLabel": "11:00 IST (Simulated)",
+      "executedAt": "2026-12-16T12:43:36.055Z"
+    },
+    {
+      "id": "wf_1797426516055",
+      "contactId": "c_arjun_indiranagar",
+      "workflowName": "WF-01: Thread & Co. — New Enquiry Router",
+      "branch": "Bulk / Corporate Order (25+ pcs)",
+      "stepsExecuted": [
+        "Trigger: Form Submitted (Thread & Co. Smart Funnel)",
+        "Action: Add Tag [source:funnel-form]",
+        "Action: Create/Update Opportunity in [Thread & Co. — Enquiries]",
+        "Condition: 3-Way Split -> [Branch B: Bulk / Corporate Order (25+ pcs)]",
+        "Action: Add Tag [type:bulk-corporate, priority:rush]",
+        "Action: Move Pipeline -> [Priority — Bulk / Rush]",
+        "Action: Internal Alert to Meera -> Sent Immediately (bypasses quiet hours)",
+        "Wait: Quiet Hours Guard (11:00 IST (Simulated)) -> Window Open (8 AM–9 PM IST)",
+        "Action: WhatsApp (SMS) -> Corporate Indicative Range (sent)",
+        "Action: Email -> Bulk Overview & Mock-up Details (sent)"
+      ],
+      "quietHoursApplied": false,
+      "clockUsedLabel": "11:00 IST (Simulated)",
+      "executedAt": "2026-12-16T12:26:36.055Z"
+    }
+  ]
+}
